@@ -1,5 +1,5 @@
-## WinBank
-# This project was developed as a team, as a part of a hackathon, where it was awarded 2nd Place among the participating teams.
+# WinBank
+## This project was developed as a team, as a part of a hackathon, where it was awarded 2nd Place among the participating teams.
 
 WinBank is a desktop banking management application developed as a team project during a hackathon. The application allows users to create accounts, manage transactions, view transaction history, and manage their personal information.
 
