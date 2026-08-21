@@ -56,147 +56,161 @@
             // lblSubtitle
             // 
             lblSubtitle.AutoSize = true;
-            lblSubtitle.Font = new Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point);
+            lblSubtitle.Font = new Font("Arial Black", 13.875F, FontStyle.Bold, GraphicsUnit.Point);
             lblSubtitle.ForeColor = SystemColors.Window;
-            lblSubtitle.Location = new Point(88, 85);
+            lblSubtitle.Location = new Point(143, 181);
+            lblSubtitle.Margin = new Padding(6, 0, 6, 0);
             lblSubtitle.Name = "lblSubtitle";
-            lblSubtitle.Size = new Size(200, 25);
+            lblSubtitle.Size = new Size(447, 52);
             lblSubtitle.TabIndex = 1;
             lblSubtitle.Text = "Update Personal Info";
             // 
             // lblName
             // 
             lblName.AutoSize = true;
-            lblName.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblName.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblName.ForeColor = SystemColors.Window;
-            lblName.Location = new Point(25, 120);
+            lblName.Location = new Point(46, 256);
+            lblName.Margin = new Padding(6, 0, 6, 0);
             lblName.Name = "lblName";
-            lblName.Size = new Size(48, 19);
+            lblName.Size = new Size(99, 37);
             lblName.TabIndex = 2;
             lblName.Text = "Name:";
             // 
             // lblEmail
             // 
             lblEmail.AutoSize = true;
-            lblEmail.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblEmail.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblEmail.ForeColor = SystemColors.Window;
-            lblEmail.Location = new Point(26, 151);
+            lblEmail.Location = new Point(48, 322);
+            lblEmail.Margin = new Padding(6, 0, 6, 0);
             lblEmail.Name = "lblEmail";
-            lblEmail.Size = new Size(44, 19);
+            lblEmail.Size = new Size(94, 37);
             lblEmail.TabIndex = 3;
             lblEmail.Text = "Email:";
             // 
             // lblPhone
             // 
             lblPhone.AutoSize = true;
-            lblPhone.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblPhone.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblPhone.ForeColor = SystemColors.Window;
-            lblPhone.Location = new Point(22, 182);
+            lblPhone.Location = new Point(41, 388);
+            lblPhone.Margin = new Padding(6, 0, 6, 0);
             lblPhone.Name = "lblPhone";
-            lblPhone.Size = new Size(51, 19);
+            lblPhone.Size = new Size(104, 37);
             lblPhone.TabIndex = 4;
             lblPhone.Text = "Phone:";
             // 
             // lblUsername
             // 
             lblUsername.AutoSize = true;
-            lblUsername.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblUsername.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblUsername.ForeColor = SystemColors.Window;
-            lblUsername.Location = new Point(22, 213);
+            lblUsername.Location = new Point(41, 454);
+            lblUsername.Margin = new Padding(6, 0, 6, 0);
             lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(76, 19);
+            lblUsername.Size = new Size(156, 37);
             lblUsername.TabIndex = 5;
             lblUsername.Text = "UserName:";
             // 
             // lblPassword
             // 
             lblPassword.AutoSize = true;
-            lblPassword.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblPassword.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblPassword.ForeColor = SystemColors.Window;
-            lblPassword.Location = new Point(22, 243);
+            lblPassword.Location = new Point(41, 518);
+            lblPassword.Margin = new Padding(6, 0, 6, 0);
             lblPassword.Name = "lblPassword";
-            lblPassword.Size = new Size(70, 19);
+            lblPassword.Size = new Size(144, 37);
             lblPassword.TabIndex = 6;
             lblPassword.Text = "Password:";
             // 
             // txtName
             // 
             txtName.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            txtName.Location = new Point(112, 117);
+            txtName.Location = new Point(208, 250);
+            txtName.Margin = new Padding(6, 6, 6, 6);
             txtName.Name = "txtName";
             txtName.ReadOnly = true;
-            txtName.Size = new Size(250, 25);
+            txtName.Size = new Size(461, 43);
             txtName.TabIndex = 7;
             txtName.Text = "Elene Akhalkatsi";
             // 
             // txtEmail
             // 
             txtEmail.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            txtEmail.Location = new Point(112, 148);
+            txtEmail.Location = new Point(208, 316);
+            txtEmail.Margin = new Padding(6, 6, 6, 6);
             txtEmail.Name = "txtEmail";
             txtEmail.ReadOnly = true;
-            txtEmail.Size = new Size(250, 25);
+            txtEmail.Size = new Size(461, 43);
             txtEmail.TabIndex = 8;
             txtEmail.Text = "elenakhalkatsi@gmail.com";
             // 
             // txtPhone
             // 
             txtPhone.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            txtPhone.Location = new Point(112, 179);
+            txtPhone.Location = new Point(208, 382);
+            txtPhone.Margin = new Padding(6, 6, 6, 6);
             txtPhone.Name = "txtPhone";
             txtPhone.ReadOnly = true;
-            txtPhone.Size = new Size(250, 25);
+            txtPhone.Size = new Size(461, 43);
             txtPhone.TabIndex = 9;
             txtPhone.Text = "+995579286042";
             // 
             // txtUsername
             // 
             txtUsername.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            txtUsername.Location = new Point(112, 210);
+            txtUsername.Location = new Point(208, 448);
+            txtUsername.Margin = new Padding(6, 6, 6, 6);
             txtUsername.Name = "txtUsername";
             txtUsername.ReadOnly = true;
-            txtUsername.Size = new Size(250, 25);
+            txtUsername.Size = new Size(461, 43);
             txtUsername.TabIndex = 10;
             txtUsername.Text = "elenakhalkatsi";
             // 
             // txtPassword
             // 
             txtPassword.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            txtPassword.Location = new Point(112, 240);
+            txtPassword.Location = new Point(208, 512);
+            txtPassword.Margin = new Padding(6, 6, 6, 6);
             txtPassword.Name = "txtPassword";
             txtPassword.ReadOnly = true;
-            txtPassword.Size = new Size(250, 25);
+            txtPassword.Size = new Size(461, 43);
             txtPassword.TabIndex = 11;
             txtPassword.Text = "********";
             // 
             // lblConfirmInfo
             // 
             lblConfirmInfo.AutoSize = true;
-            lblConfirmInfo.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblConfirmInfo.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblConfirmInfo.ForeColor = SystemColors.Window;
-            lblConfirmInfo.Location = new Point(22, 344);
+            lblConfirmInfo.Location = new Point(41, 734);
+            lblConfirmInfo.Margin = new Padding(6, 0, 6, 0);
             lblConfirmInfo.Name = "lblConfirmInfo";
-            lblConfirmInfo.Size = new Size(315, 19);
+            lblConfirmInfo.Size = new Size(655, 37);
             lblConfirmInfo.TabIndex = 12;
             lblConfirmInfo.Text = "Confirm current password to update personal info";
             // 
             // lblConfirmPassword
             // 
             lblConfirmPassword.AutoSize = true;
-            lblConfirmPassword.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblConfirmPassword.Font = new Font("Segoe UI Historic", 10.125F, FontStyle.Bold, GraphicsUnit.Point);
             lblConfirmPassword.ForeColor = SystemColors.Window;
-            lblConfirmPassword.Location = new Point(22, 381);
+            lblConfirmPassword.Location = new Point(41, 813);
+            lblConfirmPassword.Margin = new Padding(6, 0, 6, 0);
             lblConfirmPassword.Name = "lblConfirmPassword";
-            lblConfirmPassword.Size = new Size(70, 19);
+            lblConfirmPassword.Size = new Size(144, 37);
             lblConfirmPassword.TabIndex = 13;
             lblConfirmPassword.Text = "Password:";
             // 
             // txtConfirmPassword
             // 
             txtConfirmPassword.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            txtConfirmPassword.Location = new Point(112, 375);
+            txtConfirmPassword.Location = new Point(208, 800);
+            txtConfirmPassword.Margin = new Padding(6, 6, 6, 6);
             txtConfirmPassword.Name = "txtConfirmPassword";
-            txtConfirmPassword.Size = new Size(250, 25);
+            txtConfirmPassword.Size = new Size(461, 43);
             txtConfirmPassword.TabIndex = 14;
             // 
             // btnConfirm
@@ -205,9 +219,10 @@
             btnConfirm.FlatStyle = FlatStyle.Flat;
             btnConfirm.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point);
             btnConfirm.ForeColor = Color.White;
-            btnConfirm.Location = new Point(22, 406);
+            btnConfirm.Location = new Point(41, 866);
+            btnConfirm.Margin = new Padding(6, 6, 6, 6);
             btnConfirm.Name = "btnConfirm";
-            btnConfirm.Size = new Size(340, 34);
+            btnConfirm.Size = new Size(631, 73);
             btnConfirm.TabIndex = 15;
             btnConfirm.Text = "Confirm";
             btnConfirm.UseVisualStyleBackColor = false;
@@ -219,9 +234,10 @@
             btnUpdate.FlatStyle = FlatStyle.Flat;
             btnUpdate.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point);
             btnUpdate.ForeColor = Color.White;
-            btnUpdate.Location = new Point(18, 285);
+            btnUpdate.Location = new Point(33, 608);
+            btnUpdate.Margin = new Padding(6, 6, 6, 6);
             btnUpdate.Name = "btnUpdate";
-            btnUpdate.Size = new Size(344, 35);
+            btnUpdate.Size = new Size(639, 75);
             btnUpdate.TabIndex = 16;
             btnUpdate.Text = "Update";
             btnUpdate.UseVisualStyleBackColor = false;
@@ -230,9 +246,10 @@
             // Logout
             // 
             Logout.Image = Properties.Resources.BackIcon;
-            Logout.Location = new Point(301, 19);
+            Logout.Location = new Point(559, 41);
+            Logout.Margin = new Padding(6, 6, 6, 6);
             Logout.Name = "Logout";
-            Logout.Size = new Size(61, 54);
+            Logout.Size = new Size(113, 115);
             Logout.SizeMode = PictureBoxSizeMode.StretchImage;
             Logout.TabIndex = 19;
             Logout.TabStop = false;
@@ -241,9 +258,10 @@
             // pictureBox2
             // 
             pictureBox2.Image = Properties.Resources.LogoIcon;
-            pictureBox2.Location = new Point(18, 19);
+            pictureBox2.Location = new Point(33, 41);
+            pictureBox2.Margin = new Padding(6, 6, 6, 6);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(64, 54);
+            pictureBox2.Size = new Size(119, 115);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 18;
             pictureBox2.TabStop = false;
@@ -251,9 +269,10 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.Background;
-            pictureBox1.Location = new Point(8, 12);
+            pictureBox1.Location = new Point(15, 26);
+            pictureBox1.Margin = new Padding(6, 6, 6, 6);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(362, 70);
+            pictureBox1.Size = new Size(672, 149);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 17;
             pictureBox1.TabStop = false;
@@ -261,9 +280,10 @@
             // navPersonalPage
             // 
             navPersonalPage.Image = Properties.Resources.PersonalPageIcon;
-            navPersonalPage.Location = new Point(318, 494);
+            navPersonalPage.Location = new Point(591, 1054);
+            navPersonalPage.Margin = new Padding(6, 6, 6, 6);
             navPersonalPage.Name = "navPersonalPage";
-            navPersonalPage.Size = new Size(56, 55);
+            navPersonalPage.Size = new Size(104, 117);
             navPersonalPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navPersonalPage.TabIndex = 25;
             navPersonalPage.TabStop = false;
@@ -272,9 +292,10 @@
             // navSettingsPage
             // 
             navSettingsPage.Image = Properties.Resources.SettingsPageIcon;
-            navSettingsPage.Location = new Point(240, 494);
+            navSettingsPage.Location = new Point(446, 1054);
+            navSettingsPage.Margin = new Padding(6, 6, 6, 6);
             navSettingsPage.Name = "navSettingsPage";
-            navSettingsPage.Size = new Size(56, 55);
+            navSettingsPage.Size = new Size(104, 117);
             navSettingsPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navSettingsPage.TabIndex = 24;
             navSettingsPage.TabStop = false;
@@ -283,9 +304,10 @@
             // navMainPage
             // 
             navMainPage.Image = Properties.Resources.MainPageIcon;
-            navMainPage.Location = new Point(162, 494);
+            navMainPage.Location = new Point(301, 1054);
+            navMainPage.Margin = new Padding(6, 6, 6, 6);
             navMainPage.Name = "navMainPage";
-            navMainPage.Size = new Size(56, 55);
+            navMainPage.Size = new Size(104, 117);
             navMainPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navMainPage.TabIndex = 23;
             navMainPage.TabStop = false;
@@ -294,9 +316,10 @@
             // navTransactionsHistoryPage
             // 
             navTransactionsHistoryPage.Image = Properties.Resources.TransactionsHistoryPageIcon;
-            navTransactionsHistoryPage.Location = new Point(87, 494);
+            navTransactionsHistoryPage.Location = new Point(162, 1054);
+            navTransactionsHistoryPage.Margin = new Padding(6, 6, 6, 6);
             navTransactionsHistoryPage.Name = "navTransactionsHistoryPage";
-            navTransactionsHistoryPage.Size = new Size(56, 55);
+            navTransactionsHistoryPage.Size = new Size(104, 117);
             navTransactionsHistoryPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionsHistoryPage.TabIndex = 22;
             navTransactionsHistoryPage.TabStop = false;
@@ -305,9 +328,10 @@
             // navTransactionPage
             // 
             navTransactionPage.Image = Properties.Resources.TransactionPageIcon;
-            navTransactionPage.Location = new Point(12, 494);
+            navTransactionPage.Location = new Point(22, 1054);
+            navTransactionPage.Margin = new Padding(6, 6, 6, 6);
             navTransactionPage.Name = "navTransactionPage";
-            navTransactionPage.Size = new Size(56, 55);
+            navTransactionPage.Size = new Size(104, 117);
             navTransactionPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionPage.TabIndex = 21;
             navTransactionPage.TabStop = false;
@@ -316,19 +340,20 @@
             // pictureBox4
             // 
             pictureBox4.Image = Properties.Resources.Background;
-            pictureBox4.Location = new Point(-1, 479);
+            pictureBox4.Location = new Point(-2, 1022);
+            pictureBox4.Margin = new Padding(6, 6, 6, 6);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(384, 83);
+            pictureBox4.Size = new Size(713, 177);
             pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox4.TabIndex = 20;
             pictureBox4.TabStop = false;
             // 
             // SettingsPageForm
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.SteelBlue;
-            ClientSize = new Size(384, 561);
+            ClientSize = new Size(713, 1197);
             Controls.Add(navPersonalPage);
             Controls.Add(navSettingsPage);
             Controls.Add(navMainPage);
@@ -354,6 +379,7 @@
             Controls.Add(lblEmail);
             Controls.Add(lblName);
             Controls.Add(lblSubtitle);
+            Margin = new Padding(6, 6, 6, 6);
             Name = "SettingsPageForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Settings Page";

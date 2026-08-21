@@ -116,12 +116,12 @@ namespace WinBank.Presentation
             // AddAccountButton
             // 
             AddAccountButton.BackColor = Color.SteelBlue;
-            AddAccountButton.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point);
+            AddAccountButton.Font = new Font("Segoe UI Historic", 13.875F, FontStyle.Bold, GraphicsUnit.Point);
             AddAccountButton.ForeColor = SystemColors.ButtonHighlight;
-            AddAccountButton.Location = new Point(227, 408);
-            AddAccountButton.Margin = new Padding(3, 2, 3, 2);
+            AddAccountButton.Location = new Point(422, 870);
+            AddAccountButton.Margin = new Padding(6, 4, 6, 4);
             AddAccountButton.Name = "AddAccountButton";
-            AddAccountButton.Size = new Size(145, 41);
+            AddAccountButton.Size = new Size(269, 87);
             AddAccountButton.TabIndex = 4;
             AddAccountButton.Text = "Add Account";
             AddAccountButton.UseVisualStyleBackColor = false;
@@ -132,10 +132,10 @@ namespace WinBank.Presentation
             MainSection.AutoScroll = true;
             MainSection.BackColor = Color.LightSteelBlue;
             MainSection.FlowDirection = FlowDirection.TopDown;
-            MainSection.Location = new Point(10, 128);
-            MainSection.Margin = new Padding(3, 2, 3, 2);
+            MainSection.Location = new Point(19, 273);
+            MainSection.Margin = new Padding(6, 4, 6, 4);
             MainSection.Name = "MainSection";
-            MainSection.Size = new Size(362, 267);
+            MainSection.Size = new Size(672, 570);
             MainSection.TabIndex = 5;
             MainSection.WrapContents = false;
             // 
@@ -143,13 +143,13 @@ namespace WinBank.Presentation
             // 
             Balance.BackColor = Color.SteelBlue;
             Balance.Controls.Add(BalanceValueLabel);
-            Balance.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point);
+            Balance.Font = new Font("Segoe UI Historic", 13.875F, FontStyle.Bold, GraphicsUnit.Point);
             Balance.ForeColor = SystemColors.ButtonFace;
-            Balance.Location = new Point(10, 80);
-            Balance.Margin = new Padding(3, 2, 3, 2);
+            Balance.Location = new Point(19, 171);
+            Balance.Margin = new Padding(6, 4, 6, 4);
             Balance.Name = "Balance";
-            Balance.Padding = new Padding(3, 2, 3, 2);
-            Balance.Size = new Size(362, 44);
+            Balance.Padding = new Padding(6, 4, 6, 4);
+            Balance.Size = new Size(672, 94);
             Balance.TabIndex = 6;
             Balance.TabStop = false;
             Balance.Text = "Balance:";
@@ -159,17 +159,19 @@ namespace WinBank.Presentation
             BalanceValueLabel.AutoSize = true;
             BalanceValueLabel.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point);
             BalanceValueLabel.ForeColor = Color.White;
-            BalanceValueLabel.Location = new Point(8, 11);
+            BalanceValueLabel.Location = new Point(15, 23);
+            BalanceValueLabel.Margin = new Padding(6, 0, 6, 0);
             BalanceValueLabel.Name = "BalanceValueLabel";
-            BalanceValueLabel.Size = new Size(0, 19);
+            BalanceValueLabel.Size = new Size(0, 37);
             BalanceValueLabel.TabIndex = 0;
             // 
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.Background;
-            pictureBox1.Location = new Point(10, 5);
+            pictureBox1.Location = new Point(19, 11);
+            pictureBox1.Margin = new Padding(6, 6, 6, 6);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(362, 70);
+            pictureBox1.Size = new Size(672, 149);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 7;
             pictureBox1.TabStop = false;
@@ -177,9 +179,10 @@ namespace WinBank.Presentation
             // pictureBox2
             // 
             pictureBox2.Image = Properties.Resources.LogoIcon;
-            pictureBox2.Location = new Point(18, 12);
+            pictureBox2.Location = new Point(33, 26);
+            pictureBox2.Margin = new Padding(6, 6, 6, 6);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(64, 54);
+            pictureBox2.Size = new Size(119, 115);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 8;
             pictureBox2.TabStop = false;
@@ -187,9 +190,10 @@ namespace WinBank.Presentation
             // Logout
             // 
             Logout.Image = Properties.Resources.BackIcon;
-            Logout.Location = new Point(301, 12);
+            Logout.Location = new Point(559, 26);
+            Logout.Margin = new Padding(6, 6, 6, 6);
             Logout.Name = "Logout";
-            Logout.Size = new Size(61, 54);
+            Logout.Size = new Size(113, 115);
             Logout.SizeMode = PictureBoxSizeMode.StretchImage;
             Logout.TabIndex = 9;
             Logout.TabStop = false;
@@ -198,9 +202,10 @@ namespace WinBank.Presentation
             // pictureBox4
             // 
             pictureBox4.Image = Properties.Resources.Background;
-            pictureBox4.Location = new Point(-1, 479);
+            pictureBox4.Location = new Point(-2, 1022);
+            pictureBox4.Margin = new Padding(6, 6, 6, 6);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(384, 83);
+            pictureBox4.Size = new Size(713, 177);
             pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox4.TabIndex = 10;
             pictureBox4.TabStop = false;
@@ -208,9 +213,10 @@ namespace WinBank.Presentation
             // navTransactionPage
             // 
             navTransactionPage.Image = Properties.Resources.TransactionPageIcon;
-            navTransactionPage.Location = new Point(12, 494);
+            navTransactionPage.Location = new Point(22, 1054);
+            navTransactionPage.Margin = new Padding(6, 6, 6, 6);
             navTransactionPage.Name = "navTransactionPage";
-            navTransactionPage.Size = new Size(56, 55);
+            navTransactionPage.Size = new Size(104, 117);
             navTransactionPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionPage.TabIndex = 11;
             navTransactionPage.TabStop = false;
@@ -219,9 +225,10 @@ namespace WinBank.Presentation
             // navTransactionsHistoryPage
             // 
             navTransactionsHistoryPage.Image = Properties.Resources.TransactionsHistoryPageIcon;
-            navTransactionsHistoryPage.Location = new Point(87, 494);
+            navTransactionsHistoryPage.Location = new Point(162, 1054);
+            navTransactionsHistoryPage.Margin = new Padding(6, 6, 6, 6);
             navTransactionsHistoryPage.Name = "navTransactionsHistoryPage";
-            navTransactionsHistoryPage.Size = new Size(56, 55);
+            navTransactionsHistoryPage.Size = new Size(104, 117);
             navTransactionsHistoryPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionsHistoryPage.TabIndex = 12;
             navTransactionsHistoryPage.TabStop = false;
@@ -230,9 +237,10 @@ namespace WinBank.Presentation
             // navMainPage
             // 
             navMainPage.Image = Properties.Resources.MainPageIcon;
-            navMainPage.Location = new Point(162, 494);
+            navMainPage.Location = new Point(301, 1054);
+            navMainPage.Margin = new Padding(6, 6, 6, 6);
             navMainPage.Name = "navMainPage";
-            navMainPage.Size = new Size(56, 55);
+            navMainPage.Size = new Size(104, 117);
             navMainPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navMainPage.TabIndex = 13;
             navMainPage.TabStop = false;
@@ -241,9 +249,10 @@ namespace WinBank.Presentation
             // navSettingsPage
             // 
             navSettingsPage.Image = Properties.Resources.SettingsPageIcon;
-            navSettingsPage.Location = new Point(240, 494);
+            navSettingsPage.Location = new Point(446, 1054);
+            navSettingsPage.Margin = new Padding(6, 6, 6, 6);
             navSettingsPage.Name = "navSettingsPage";
-            navSettingsPage.Size = new Size(56, 55);
+            navSettingsPage.Size = new Size(104, 117);
             navSettingsPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navSettingsPage.TabIndex = 14;
             navSettingsPage.TabStop = false;
@@ -252,9 +261,10 @@ namespace WinBank.Presentation
             // navPersonalPage
             // 
             navPersonalPage.Image = Properties.Resources.PersonalPageIcon;
-            navPersonalPage.Location = new Point(318, 494);
+            navPersonalPage.Location = new Point(591, 1054);
+            navPersonalPage.Margin = new Padding(6, 6, 6, 6);
             navPersonalPage.Name = "navPersonalPage";
-            navPersonalPage.Size = new Size(56, 55);
+            navPersonalPage.Size = new Size(104, 117);
             navPersonalPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navPersonalPage.TabIndex = 15;
             navPersonalPage.TabStop = false;
@@ -262,10 +272,10 @@ namespace WinBank.Presentation
             // 
             // MainPage
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.SteelBlue;
-            ClientSize = new Size(384, 561);
+            ClientSize = new Size(713, 1197);
             Controls.Add(navPersonalPage);
             Controls.Add(navSettingsPage);
             Controls.Add(navMainPage);
@@ -278,7 +288,7 @@ namespace WinBank.Presentation
             Controls.Add(Balance);
             Controls.Add(MainSection);
             Controls.Add(AddAccountButton);
-            Margin = new Padding(3, 2, 3, 2);
+            Margin = new Padding(6, 4, 6, 4);
             Name = "MainPage";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)ProfileIcon).EndInit();

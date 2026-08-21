@@ -15,7 +15,6 @@
         private System.Windows.Forms.Label lblLastTransactions;
         private System.Windows.Forms.Label lblSortBy;
         private System.Windows.Forms.ComboBox cmbSortBy;
-        private System.Windows.Forms.FlowLayoutPanel flowTransactions;
 
         protected override void Dispose(bool disposing)
         {
@@ -40,7 +39,6 @@
             lblLastTransactions = new Label();
             lblSortBy = new Label();
             cmbSortBy = new ComboBox();
-            flowTransactions = new FlowLayoutPanel();
             Logout = new PictureBox();
             pictureBox2 = new PictureBox();
             pictureBox1 = new PictureBox();
@@ -65,47 +63,49 @@
             // lblSubtitle
             // 
             lblSubtitle.AutoSize = true;
-            lblSubtitle.Font = new Font("Arial", 14F, FontStyle.Regular, GraphicsUnit.Point);
+            lblSubtitle.Font = new Font("Arial Black", 14F, FontStyle.Bold, GraphicsUnit.Point);
             lblSubtitle.ForeColor = SystemColors.Window;
-            lblSubtitle.Location = new Point(57, 85);
+            lblSubtitle.Location = new Point(68, 178);
             lblSubtitle.Name = "lblSubtitle";
-            lblSubtitle.Size = new Size(251, 22);
+            lblSubtitle.Size = new Size(564, 54);
             lblSubtitle.TabIndex = 1;
             lblSubtitle.Text = "TRANSACTIONS HISTORY";
+            lblSubtitle.Click += lblSubtitle_Click;
             // 
             // panelReport
             // 
             panelReport.BackColor = Color.LightSteelBlue;
             panelReport.BorderStyle = BorderStyle.FixedSingle;
-            panelReport.Controls.Add(lblReport);
-            panelReport.Controls.Add(lblMonths);
-            panelReport.Controls.Add(cmbMonths);
-            panelReport.Controls.Add(lblIncomeTitle);
-            panelReport.Controls.Add(lblIncome);
-            panelReport.Controls.Add(lblExpenseTitle);
+            panelReport.Controls.Add(lblLastTransactions);
             panelReport.Controls.Add(lblExpense);
-            panelReport.Location = new Point(12, 121);
+            panelReport.Controls.Add(lblExpenseTitle);
+            panelReport.Controls.Add(lblIncome);
+            panelReport.Controls.Add(lblIncomeTitle);
+            panelReport.Location = new Point(53, 419);
             panelReport.Name = "panelReport";
-            panelReport.Size = new Size(360, 132);
+            panelReport.Size = new Size(592, 241);
             panelReport.TabIndex = 2;
+            panelReport.Paint += panelReport_Paint;
             // 
             // lblReport
             // 
             lblReport.AutoSize = true;
-            lblReport.Font = new Font("Arial", 10F, FontStyle.Bold, GraphicsUnit.Point);
-            lblReport.Location = new Point(3, 10);
+            lblReport.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            lblReport.ForeColor = SystemColors.Window;
+            lblReport.Location = new Point(162, 248);
             lblReport.Name = "lblReport";
-            lblReport.Size = new Size(164, 16);
+            lblReport.Size = new Size(362, 45);
             lblReport.TabIndex = 0;
             lblReport.Text = "Report for last months";
             // 
             // lblMonths
             // 
             lblMonths.AutoSize = true;
-            lblMonths.Font = new Font("Arial", 9F, FontStyle.Regular, GraphicsUnit.Point);
-            lblMonths.Location = new Point(7, 40);
+            lblMonths.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            lblMonths.ForeColor = SystemColors.Window;
+            lblMonths.Location = new Point(46, 337);
             lblMonths.Name = "lblMonths";
-            lblMonths.Size = new Size(52, 15);
+            lblMonths.Size = new Size(142, 45);
             lblMonths.TabIndex = 1;
             lblMonths.Text = "months:";
             // 
@@ -115,9 +115,9 @@
             cmbMonths.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbMonths.FormattingEnabled = true;
             cmbMonths.Items.AddRange(new object[] { "1", "3", "6", "12" });
-            cmbMonths.Location = new Point(65, 37);
+            cmbMonths.Location = new Point(209, 334);
             cmbMonths.Name = "cmbMonths";
-            cmbMonths.Size = new Size(284, 23);
+            cmbMonths.Size = new Size(284, 53);
             cmbMonths.TabIndex = 2;
             // 
             // lblIncomeTitle
@@ -125,9 +125,9 @@
             lblIncomeTitle.AutoSize = true;
             lblIncomeTitle.Font = new Font("Arial", 10F, FontStyle.Bold, GraphicsUnit.Point);
             lblIncomeTitle.ForeColor = Color.Green;
-            lblIncomeTitle.Location = new Point(7, 80);
+            lblIncomeTitle.Location = new Point(63, 72);
             lblIncomeTitle.Name = "lblIncomeTitle";
-            lblIncomeTitle.Size = new Size(58, 16);
+            lblIncomeTitle.Size = new Size(112, 32);
             lblIncomeTitle.TabIndex = 3;
             lblIncomeTitle.Text = "Income";
             // 
@@ -135,9 +135,9 @@
             // 
             lblIncome.AutoSize = true;
             lblIncome.Font = new Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            lblIncome.Location = new Point(7, 105);
+            lblIncome.Location = new Point(63, 126);
             lblIncome.Name = "lblIncome";
-            lblIncome.Size = new Size(75, 18);
+            lblIncome.Size = new Size(151, 36);
             lblIncome.TabIndex = 4;
             lblIncome.Text = "0.00 GEL";
             // 
@@ -146,9 +146,9 @@
             lblExpenseTitle.AutoSize = true;
             lblExpenseTitle.Font = new Font("Arial", 10F, FontStyle.Bold, GraphicsUnit.Point);
             lblExpenseTitle.ForeColor = Color.Red;
-            lblExpenseTitle.Location = new Point(173, 80);
+            lblExpenseTitle.Location = new Point(305, 72);
             lblExpenseTitle.Name = "lblExpenseTitle";
-            lblExpenseTitle.Size = new Size(68, 16);
+            lblExpenseTitle.Size = new Size(126, 32);
             lblExpenseTitle.TabIndex = 5;
             lblExpenseTitle.Text = "Expense";
             // 
@@ -156,9 +156,9 @@
             // 
             lblExpense.AutoSize = true;
             lblExpense.Font = new Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            lblExpense.Location = new Point(173, 105);
+            lblExpense.Location = new Point(305, 126);
             lblExpense.Name = "lblExpense";
-            lblExpense.Size = new Size(75, 18);
+            lblExpense.Size = new Size(151, 36);
             lblExpense.TabIndex = 6;
             lblExpense.Text = "0.00 GEL";
             // 
@@ -167,20 +167,21 @@
             lblLastTransactions.AutoSize = true;
             lblLastTransactions.Font = new Font("Arial", 11F, FontStyle.Bold, GraphicsUnit.Point);
             lblLastTransactions.ForeColor = SystemColors.Window;
-            lblLastTransactions.Location = new Point(12, 265);
+            lblLastTransactions.Location = new Point(136, 12);
             lblLastTransactions.Name = "lblLastTransactions";
-            lblLastTransactions.Size = new Size(129, 18);
+            lblLastTransactions.Size = new Size(264, 35);
             lblLastTransactions.TabIndex = 3;
             lblLastTransactions.Text = "Last transactions";
+            lblLastTransactions.Click += lblLastTransactions_Click;
             // 
             // lblSortBy
             // 
             lblSortBy.AutoSize = true;
-            lblSortBy.Font = new Font("Arial", 9.75F, FontStyle.Bold, GraphicsUnit.Point);
+            lblSortBy.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
             lblSortBy.ForeColor = SystemColors.Window;
-            lblSortBy.Location = new Point(10, 293);
+            lblSortBy.Location = new Point(46, 701);
             lblSortBy.Name = "lblSortBy";
-            lblSortBy.Size = new Size(53, 16);
+            lblSortBy.Size = new Size(127, 45);
             lblSortBy.TabIndex = 4;
             lblSortBy.Text = "Sort By";
             // 
@@ -189,28 +190,18 @@
             cmbSortBy.BackColor = SystemColors.ActiveCaption;
             cmbSortBy.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbSortBy.FormattingEnabled = true;
-            cmbSortBy.Location = new Point(69, 291);
+            cmbSortBy.Location = new Point(190, 695);
             cmbSortBy.Name = "cmbSortBy";
-            cmbSortBy.Size = new Size(303, 23);
+            cmbSortBy.Size = new Size(303, 53);
             cmbSortBy.TabIndex = 5;
             cmbSortBy.SelectedIndexChanged += cmbSortBy_SelectedIndexChanged;
-            // 
-            // flowTransactions
-            // 
-            flowTransactions.AutoScroll = true;
-            flowTransactions.FlowDirection = FlowDirection.TopDown;
-            flowTransactions.Location = new Point(12, 320);
-            flowTransactions.Name = "flowTransactions";
-            flowTransactions.Size = new Size(360, 153);
-            flowTransactions.TabIndex = 6;
-            flowTransactions.WrapContents = false;
             // 
             // Logout
             // 
             Logout.Image = Properties.Resources.BackIcon;
-            Logout.Location = new Point(301, 19);
+            Logout.Location = new Point(559, 41);
             Logout.Name = "Logout";
-            Logout.Size = new Size(61, 54);
+            Logout.Size = new Size(113, 115);
             Logout.SizeMode = PictureBoxSizeMode.StretchImage;
             Logout.TabIndex = 25;
             Logout.TabStop = false;
@@ -219,9 +210,9 @@
             // pictureBox2
             // 
             pictureBox2.Image = Properties.Resources.LogoIcon;
-            pictureBox2.Location = new Point(18, 19);
+            pictureBox2.Location = new Point(33, 41);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(64, 54);
+            pictureBox2.Size = new Size(119, 115);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 24;
             pictureBox2.TabStop = false;
@@ -229,9 +220,9 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.Background;
-            pictureBox1.Location = new Point(10, 12);
+            pictureBox1.Location = new Point(22, 26);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(362, 70);
+            pictureBox1.Size = new Size(672, 149);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 23;
             pictureBox1.TabStop = false;
@@ -239,9 +230,9 @@
             // navPersonalPage
             // 
             navPersonalPage.Image = Properties.Resources.PersonalPageIcon;
-            navPersonalPage.Location = new Point(318, 494);
+            navPersonalPage.Location = new Point(591, 1054);
             navPersonalPage.Name = "navPersonalPage";
-            navPersonalPage.Size = new Size(56, 55);
+            navPersonalPage.Size = new Size(104, 117);
             navPersonalPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navPersonalPage.TabIndex = 31;
             navPersonalPage.TabStop = false;
@@ -250,9 +241,9 @@
             // navSettingsPage
             // 
             navSettingsPage.Image = Properties.Resources.SettingsPageIcon;
-            navSettingsPage.Location = new Point(240, 494);
+            navSettingsPage.Location = new Point(446, 1054);
             navSettingsPage.Name = "navSettingsPage";
-            navSettingsPage.Size = new Size(56, 55);
+            navSettingsPage.Size = new Size(104, 117);
             navSettingsPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navSettingsPage.TabIndex = 30;
             navSettingsPage.TabStop = false;
@@ -261,9 +252,9 @@
             // navMainPage
             // 
             navMainPage.Image = Properties.Resources.MainPageIcon;
-            navMainPage.Location = new Point(162, 494);
+            navMainPage.Location = new Point(301, 1054);
             navMainPage.Name = "navMainPage";
-            navMainPage.Size = new Size(56, 55);
+            navMainPage.Size = new Size(104, 117);
             navMainPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navMainPage.TabIndex = 29;
             navMainPage.TabStop = false;
@@ -272,9 +263,9 @@
             // navTransactionsHistoryPage
             // 
             navTransactionsHistoryPage.Image = Properties.Resources.TransactionsHistoryPageIcon;
-            navTransactionsHistoryPage.Location = new Point(87, 494);
+            navTransactionsHistoryPage.Location = new Point(162, 1054);
             navTransactionsHistoryPage.Name = "navTransactionsHistoryPage";
-            navTransactionsHistoryPage.Size = new Size(56, 55);
+            navTransactionsHistoryPage.Size = new Size(104, 117);
             navTransactionsHistoryPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionsHistoryPage.TabIndex = 28;
             navTransactionsHistoryPage.TabStop = false;
@@ -283,9 +274,9 @@
             // navTransactionPage
             // 
             navTransactionPage.Image = Properties.Resources.TransactionPageIcon;
-            navTransactionPage.Location = new Point(12, 494);
+            navTransactionPage.Location = new Point(22, 1054);
             navTransactionPage.Name = "navTransactionPage";
-            navTransactionPage.Size = new Size(56, 55);
+            navTransactionPage.Size = new Size(104, 117);
             navTransactionPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionPage.TabIndex = 27;
             navTransactionPage.TabStop = false;
@@ -294,9 +285,9 @@
             // pictureBox4
             // 
             pictureBox4.Image = Properties.Resources.Background;
-            pictureBox4.Location = new Point(-1, 479);
+            pictureBox4.Location = new Point(-2, 1022);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(384, 83);
+            pictureBox4.Size = new Size(713, 177);
             pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox4.TabIndex = 26;
             pictureBox4.TabStop = false;
@@ -304,7 +295,12 @@
             // TransactionsHistoryForm
             // 
             BackColor = Color.SteelBlue;
-            ClientSize = new Size(384, 561);
+            ClientSize = new Size(713, 1197);
+            Controls.Add(cmbMonths);
+            Controls.Add(cmbSortBy);
+            Controls.Add(lblReport);
+            Controls.Add(pictureBox2);
+            Controls.Add(lblMonths);
             Controls.Add(navPersonalPage);
             Controls.Add(navSettingsPage);
             Controls.Add(navMainPage);
@@ -312,14 +308,11 @@
             Controls.Add(navTransactionPage);
             Controls.Add(pictureBox4);
             Controls.Add(Logout);
-            Controls.Add(pictureBox2);
             Controls.Add(pictureBox1);
-            Controls.Add(flowTransactions);
-            Controls.Add(cmbSortBy);
             Controls.Add(lblSortBy);
-            Controls.Add(lblLastTransactions);
             Controls.Add(panelReport);
             Controls.Add(lblSubtitle);
+            Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             Name = "TransactionsHistoryForm";

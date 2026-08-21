@@ -52,7 +52,6 @@ namespace WinBank.Presentation
 
         private void DisplayTransactions()
         {
-            flowTransactions.Controls.Clear();
 
             foreach (var transaction in _transactions)
             {
@@ -61,7 +60,6 @@ namespace WinBank.Presentation
 
                 var transactionItem = new Panel
                 {
-                    Size = new Size(flowTransactions.Width - 20, 100),
                     Margin = new Padding(0, 0, 0, 10),
                     BackColor = Color.White,
                     BorderStyle = BorderStyle.FixedSingle
@@ -90,7 +88,7 @@ namespace WinBank.Presentation
                     Font = new Font("Arial", 10),
                     Location = new Point(10, 35),
                     AutoSize = true,
-                    MaximumSize = new Size(flowTransactions.Width - 40, 0)
+
                 };
 
                 var dateLabel = new Label
@@ -117,8 +115,7 @@ namespace WinBank.Presentation
                 transactionItem.Controls.Add(dateLabel);
                 //transactionItem.Controls.Add(accountsLabel);
 
-                flowTransactions.Controls.Add(transactionItem);
-            }
+                }
         }
 
         private void cmbSortBy_SelectedIndexChanged(object sender, EventArgs e)
@@ -147,5 +144,25 @@ namespace WinBank.Presentation
             LoadTransactions();
         }
         private void nav_Click(object sender, EventArgs e) => _formsNavigator.Navigate(_currentUser, sender, this);
+
+        private void panelReport_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void flowTransactions_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void lblSubtitle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblLastTransactions_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

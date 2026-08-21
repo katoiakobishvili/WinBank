@@ -9,7 +9,6 @@
         public TextBox ToTextBox;
         private Label AmountLabel;
         public TextBox AmountTextBox;
-        private Label ValLabel;
         public TextBox ValTextBox;
         private Label CommentLabel;
         public TextBox CommentTextBox;
@@ -32,7 +31,6 @@
             ToTextBox = new TextBox();
             AmountLabel = new Label();
             AmountTextBox = new TextBox();
-            ValLabel = new Label();
             ValTextBox = new TextBox();
             CommentLabel = new Label();
             CommentTextBox = new TextBox();
@@ -46,7 +44,6 @@
             navTransactionsHistoryPage = new PictureBox();
             navTransactionPage = new PictureBox();
             pictureBox4 = new PictureBox();
-            AccountsComboBox = new ComboBox();
             ((System.ComponentModel.ISupportInitialize)Logout).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -65,7 +62,7 @@
             SubtitleLabel.ForeColor = SystemColors.Window;
             SubtitleLabel.Location = new Point(117, 85);
             SubtitleLabel.Name = "SubtitleLabel";
-            SubtitleLabel.Size = new Size(142, 22);
+            SubtitleLabel.Size = new Size(284, 43);
             SubtitleLabel.TabIndex = 1;
             SubtitleLabel.Text = "Transfer money";
             // 
@@ -76,90 +73,80 @@
             FromLabel.ForeColor = SystemColors.Window;
             FromLabel.Location = new Point(12, 119);
             FromLabel.Name = "FromLabel";
-            FromLabel.Size = new Size(43, 17);
+            FromLabel.Size = new Size(84, 35);
             FromLabel.TabIndex = 2;
             FromLabel.Text = "From";
             // 
             // ToLabel
             // 
             ToLabel.AutoSize = true;
-            ToLabel.Font = new Font("Arial", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
+            ToLabel.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
             ToLabel.ForeColor = SystemColors.Window;
-            ToLabel.Location = new Point(12, 167);
+            ToLabel.Location = new Point(83, 211);
             ToLabel.Name = "ToLabel";
-            ToLabel.Size = new Size(23, 17);
+            ToLabel.Size = new Size(66, 45);
             ToLabel.TabIndex = 4;
-            ToLabel.Text = "To";
+            ToLabel.Text = "To:";
             // 
             // ToTextBox
             // 
             ToTextBox.Font = new Font("Arial", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            ToTextBox.Location = new Point(12, 187);
+            ToTextBox.Location = new Point(90, 273);
             ToTextBox.Name = "ToTextBox";
             ToTextBox.PlaceholderText = "Enter recipient's account number";
-            ToTextBox.Size = new Size(362, 23);
+            ToTextBox.Size = new Size(362, 38);
             ToTextBox.TabIndex = 5;
             // 
             // AmountLabel
             // 
             AmountLabel.AutoSize = true;
-            AmountLabel.Font = new Font("Arial", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
+            AmountLabel.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
             AmountLabel.ForeColor = SystemColors.Window;
-            AmountLabel.Location = new Point(12, 231);
+            AmountLabel.Location = new Point(83, 367);
             AmountLabel.Name = "AmountLabel";
-            AmountLabel.Size = new Size(58, 17);
+            AmountLabel.Size = new Size(141, 45);
             AmountLabel.TabIndex = 6;
             AmountLabel.Text = "Amount";
+            AmountLabel.Click += AmountLabel_Click;
             // 
             // AmountTextBox
             // 
             AmountTextBox.Font = new Font("Arial", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            AmountTextBox.Location = new Point(12, 251);
+            AmountTextBox.Location = new Point(90, 433);
             AmountTextBox.Name = "AmountTextBox";
             AmountTextBox.PlaceholderText = "0.00";
-            AmountTextBox.Size = new Size(362, 23);
+            AmountTextBox.Size = new Size(362, 38);
             AmountTextBox.TabIndex = 7;
-            // 
-            // ValLabel
-            // 
-            ValLabel.AutoSize = true;
-            ValLabel.Font = new Font("Arial", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            ValLabel.ForeColor = SystemColors.Window;
-            ValLabel.Location = new Point(400, 240);
-            ValLabel.Name = "ValLabel";
-            ValLabel.Size = new Size(32, 16);
-            ValLabel.TabIndex = 8;
-            ValLabel.Text = "VAL";
             // 
             // ValTextBox
             // 
             ValTextBox.BackColor = SystemColors.Control;
             ValTextBox.Font = new Font("Arial", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            ValTextBox.Location = new Point(400, 266);
+            ValTextBox.Location = new Point(471, 433);
             ValTextBox.Name = "ValTextBox";
             ValTextBox.ReadOnly = true;
-            ValTextBox.Size = new Size(50, 23);
+            ValTextBox.Size = new Size(62, 38);
             ValTextBox.TabIndex = 9;
             ValTextBox.Text = "GEL";
             // 
             // CommentLabel
             // 
             CommentLabel.AutoSize = true;
-            CommentLabel.Font = new Font("Arial", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            CommentLabel.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point);
             CommentLabel.ForeColor = SystemColors.Window;
-            CommentLabel.Location = new Point(12, 277);
+            CommentLabel.Location = new Point(83, 511);
             CommentLabel.Name = "CommentLabel";
-            CommentLabel.Size = new Size(67, 16);
+            CommentLabel.Size = new Size(168, 45);
             CommentLabel.TabIndex = 10;
             CommentLabel.Text = "Comment";
             // 
             // CommentTextBox
             // 
             CommentTextBox.Font = new Font("Arial", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            CommentTextBox.Location = new Point(12, 296);
+            CommentTextBox.Location = new Point(90, 601);
             CommentTextBox.Name = "CommentTextBox";
             CommentTextBox.PlaceholderText = "Optional message";
-            CommentTextBox.Size = new Size(362, 23);
+            CommentTextBox.Size = new Size(362, 38);
             CommentTextBox.TabIndex = 11;
             // 
             // TransferButton
@@ -168,7 +155,7 @@
             TransferButton.Cursor = Cursors.Hand;
             TransferButton.Font = new Font("Arial", 12F, FontStyle.Bold, GraphicsUnit.Point);
             TransferButton.ForeColor = Color.White;
-            TransferButton.Location = new Point(12, 338);
+            TransferButton.Location = new Point(162, 743);
             TransferButton.Name = "TransferButton";
             TransferButton.Size = new Size(362, 47);
             TransferButton.TabIndex = 12;
@@ -179,9 +166,9 @@
             // Logout
             // 
             Logout.Image = Properties.Resources.BackIcon;
-            Logout.Location = new Point(303, 19);
+            Logout.Location = new Point(559, 41);
             Logout.Name = "Logout";
-            Logout.Size = new Size(61, 54);
+            Logout.Size = new Size(113, 115);
             Logout.SizeMode = PictureBoxSizeMode.StretchImage;
             Logout.TabIndex = 22;
             Logout.TabStop = false;
@@ -190,9 +177,9 @@
             // pictureBox2
             // 
             pictureBox2.Image = Properties.Resources.LogoIcon;
-            pictureBox2.Location = new Point(20, 19);
+            pictureBox2.Location = new Point(33, 41);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(64, 54);
+            pictureBox2.Size = new Size(119, 115);
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 21;
             pictureBox2.TabStop = false;
@@ -200,9 +187,9 @@
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources.Background;
-            pictureBox1.Location = new Point(12, 12);
+            pictureBox1.Location = new Point(22, 26);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(362, 70);
+            pictureBox1.Size = new Size(672, 149);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 20;
             pictureBox1.TabStop = false;
@@ -210,9 +197,9 @@
             // navPersonalPage
             // 
             navPersonalPage.Image = Properties.Resources.PersonalPageIcon;
-            navPersonalPage.Location = new Point(319, 494);
+            navPersonalPage.Location = new Point(591, 1054);
             navPersonalPage.Name = "navPersonalPage";
-            navPersonalPage.Size = new Size(56, 55);
+            navPersonalPage.Size = new Size(104, 117);
             navPersonalPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navPersonalPage.TabIndex = 28;
             navPersonalPage.TabStop = false;
@@ -221,9 +208,9 @@
             // navSettingsPage
             // 
             navSettingsPage.Image = Properties.Resources.SettingsPageIcon;
-            navSettingsPage.Location = new Point(241, 494);
+            navSettingsPage.Location = new Point(446, 1054);
             navSettingsPage.Name = "navSettingsPage";
-            navSettingsPage.Size = new Size(56, 55);
+            navSettingsPage.Size = new Size(104, 117);
             navSettingsPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navSettingsPage.TabIndex = 27;
             navSettingsPage.TabStop = false;
@@ -232,9 +219,9 @@
             // navMainPage
             // 
             navMainPage.Image = Properties.Resources.MainPageIcon;
-            navMainPage.Location = new Point(163, 494);
+            navMainPage.Location = new Point(301, 1054);
             navMainPage.Name = "navMainPage";
-            navMainPage.Size = new Size(56, 55);
+            navMainPage.Size = new Size(104, 117);
             navMainPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navMainPage.TabIndex = 26;
             navMainPage.TabStop = false;
@@ -243,9 +230,9 @@
             // navTransactionsHistoryPage
             // 
             navTransactionsHistoryPage.Image = Properties.Resources.TransactionsHistoryPageIcon;
-            navTransactionsHistoryPage.Location = new Point(88, 494);
+            navTransactionsHistoryPage.Location = new Point(162, 1054);
             navTransactionsHistoryPage.Name = "navTransactionsHistoryPage";
-            navTransactionsHistoryPage.Size = new Size(56, 55);
+            navTransactionsHistoryPage.Size = new Size(104, 117);
             navTransactionsHistoryPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionsHistoryPage.TabIndex = 25;
             navTransactionsHistoryPage.TabStop = false;
@@ -254,9 +241,9 @@
             // navTransactionPage
             // 
             navTransactionPage.Image = Properties.Resources.TransactionPageIcon;
-            navTransactionPage.Location = new Point(13, 494);
+            navTransactionPage.Location = new Point(22, 1054);
             navTransactionPage.Name = "navTransactionPage";
-            navTransactionPage.Size = new Size(56, 55);
+            navTransactionPage.Size = new Size(104, 117);
             navTransactionPage.SizeMode = PictureBoxSizeMode.StretchImage;
             navTransactionPage.TabIndex = 24;
             navTransactionPage.TabStop = false;
@@ -265,26 +252,17 @@
             // pictureBox4
             // 
             pictureBox4.Image = Properties.Resources.Background;
-            pictureBox4.Location = new Point(0, 479);
+            pictureBox4.Location = new Point(-2, 1022);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(384, 83);
+            pictureBox4.Size = new Size(713, 177);
             pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox4.TabIndex = 23;
             pictureBox4.TabStop = false;
             // 
-            // AccountsComboBox
-            // 
-            AccountsComboBox.FormattingEnabled = true;
-            AccountsComboBox.Location = new Point(12, 142);
-            AccountsComboBox.Name = "AccountsComboBox";
-            AccountsComboBox.Size = new Size(360, 23);
-            AccountsComboBox.TabIndex = 29;
-            // 
             // TransactionForm
             // 
             BackColor = Color.SteelBlue;
-            ClientSize = new Size(384, 561);
-            Controls.Add(AccountsComboBox);
+            ClientSize = new Size(713, 1197);
             Controls.Add(navPersonalPage);
             Controls.Add(navSettingsPage);
             Controls.Add(navMainPage);
@@ -300,7 +278,6 @@
             Controls.Add(ToTextBox);
             Controls.Add(AmountLabel);
             Controls.Add(AmountTextBox);
-            Controls.Add(ValLabel);
             Controls.Add(ValTextBox);
             Controls.Add(CommentLabel);
             Controls.Add(CommentTextBox);
@@ -332,6 +309,5 @@
         private PictureBox navTransactionsHistoryPage;
         private PictureBox navTransactionPage;
         private PictureBox pictureBox4;
-        private ComboBox AccountsComboBox;
     }
 }

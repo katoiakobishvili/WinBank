@@ -19,28 +19,13 @@ namespace WinBank.Presentation
             _transactionService = transactionService;
             _formsNavigator = formsNavigator;
             InitializeComponent();
-            SetAccountsComboBox();
         }
 
-        public void SetAccountsComboBox()
-        {
-            var accNos = _currentUser.Accounts.Select(a => a.AccountNo).ToArray();
-            AccountsComboBox.Items.AddRange(accNos);
-
-            AccountsComboBox.SelectedIndex = 0;
-        }
-
+       
         private void TransferButton_Click(object sender, EventArgs e)
         {
             try
-            {
-                if (string.IsNullOrWhiteSpace(AccountsComboBox.Text))
-                {
-                    MessageBox.Show("Please enter sender account number", "Validation Error",
-                        MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    return;
-                }
-
+            { 
                 if (string.IsNullOrWhiteSpace(ToTextBox.Text))
                 {
                     MessageBox.Show("Please enter recipient account number", "Validation Error",
@@ -57,7 +42,6 @@ namespace WinBank.Presentation
 
                 var transaction = new Transaction
                 {
-                    From = AccountsComboBox.Text,
                     To = ToTextBox.Text,
                     Amount = amount,
                     Comment = CommentTextBox.Text,
@@ -89,5 +73,10 @@ namespace WinBank.Presentation
             }
         }
         private void nav_Click(object sender, EventArgs e) => _formsNavigator.Navigate(_currentUser, sender, this);
+
+        private void AmountLabel_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
